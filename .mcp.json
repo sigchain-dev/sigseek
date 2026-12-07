@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "sigseek": {
+      "type": "http",
+      "url": "https://sigchain.dev/mcp"
+    }
+  }
+}

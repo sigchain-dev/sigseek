@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sigchain-sigseek"
+version = "0.1.0"
+description = "Client for SIGSEEK, SIGCHAIN's free agent search: outage history, agent and wallet reputation, and trust reports for the AI agent economy."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["sigchain", "sigseek", "ai-agents", "mcp", "x402", "outage-history", "agent-reputation", "trust-report"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Developers",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://sigchain.dev"
+Repository = "https://github.com/sigchain-dev/sigseek"
+Documentation = "https://sigchain.dev/llms.txt"
+
+[tool.setuptools.packages.find]
+where = ["src"]

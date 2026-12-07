@@ -1,0 +1,33 @@
+{
+  "name": "sigchain-sigseek",
+  "version": "0.1.0",
+  "description": "Client for SIGSEEK, SIGCHAIN's free agent search: outage history, agent and wallet reputation, and trust reports for the AI agent economy.",
+  "keywords": ["sigchain", "sigseek", "ai-agents", "mcp", "x402", "outage-history", "agent-reputation", "trust-report"],
+  "homepage": "https://sigchain.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sigchain-dev/sigseek.git",
+    "directory": "packages/js"
+  },
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "tsc -p tsconfig.json && node --test test/*.test.mjs",
+    "prepack": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}
